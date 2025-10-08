@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "rachman.forniandi.testfeandroid"
+    namespace = "rachman.forniandi.testfeandroidnew"
     compileSdk = 36
 
     defaultConfig {

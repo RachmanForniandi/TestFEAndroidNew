@@ -28,7 +28,7 @@
             android:layout_height="wrap_content"
             tools:text="this is for name "
             app:layout_constraintTop_toTopOf="parent"
-            app:layout_constraintStart_toEndOf="@id/txt_lbl_username"
+            app:layout_constraintStart_toEndOf="@+id/txt_lbl_username"
             android:layout_marginTop="12dp"
             android:layout_marginStart="16dp"/>
 
